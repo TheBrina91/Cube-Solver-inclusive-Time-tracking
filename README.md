@@ -30,6 +30,19 @@ Eine App, die Timer, Mischen und Anleitungen an einem Ort bündelt. Ergebnis: ei
 - `index.html`: Web-App mit HTML, CSS und JavaScript, als installierbare App (PWA)
 - `main.py`: Desktop-App mit Python, CustomTkinter und SQLite
 
+## Mit KI erstellt
+Dieses Projekt ist mit Unterstützung von KI-Werkzeugen entstanden. Idee, Anforderungen, Tests und die Entscheidung, was übernommen wird, liegen bei mir.
+
+## Datenschutz
+- Keine Cookies, kein Tracking, keine Werbung, keine Anmeldung.
+- Keine Verbindung zu fremden Servern: Schriften und Code liegen direkt im Projekt.
+- Deine Zeiten werden nur in deinem eigenen Browser gespeichert (localStorage) und nirgendwohin gesendet.
+- Die Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch nötige Daten wie die IP-Adresse. Details: [GitHub-Datenschutzerklärung](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Urheberrecht
+Alle Grafiken werden im Code erzeugt, die App-Symbole sind selbst erstellt. Es werden keine fremden Bilder, Musikstücke, Logos oder Schriften ohne passende Lizenz verwendet. Die Schriften stehen unter der SIL Open Font License.
+Würfel-Begriffe wie CFOP oder Roux sind allgemeine Lösungsmethoden. Markennamen von Würfelherstellern werden nicht verwendet.
+
 ## Mitwirkende
 - Sabrina Preuß (@TheBrina91): Idee, fachliche Anforderungen, Umsetzung
 
